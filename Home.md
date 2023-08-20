@@ -1,0 +1,1 @@
+This is my website, developed to fool around and display my so-to-say accomplishments.
